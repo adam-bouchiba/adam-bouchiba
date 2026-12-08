@@ -126,23 +126,6 @@ Currently seeking a six-month final-year internship in cybersecurity, security R
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:7C3AED&height=4"/>
 
-## ⬡ PROFESSIONAL EXPERIENCE
-
-### AI Growth Engineer Intern | Takima
-
-`2026`
-
-- AI integration and workflow automation.
-- Development of a chatbot using the DeepSeek API.
-- Creation of an AI-powered sales assistant using NotebookLM.
-- Front-end development with React.
-- Project coordination and technical proposal preparation.
-
-### C++ Software Developer Intern
-
-- Hands-on experience in C++ software development.
-- Software debugging and technical problem-solving.
-- Understanding existing codebases and software development workflows.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:3B82F6&height=4"/>
 
