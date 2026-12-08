@@ -26,7 +26,6 @@
 > DESIGNATION ....... Adam Bouchiba
 > CLASS .............. Cybersecurity Engineering Student — ECE Paris
 > SPECIALTY .......... Offensive Security · Network Security · Systems
-> CURRENT OBJECTIVE .. 6-month internship, San Francisco — Feb 2027
 > PHILOSOPHY ......... Take it apart. Understand every layer. Rebuild it stronger.
 ```
 
@@ -63,7 +62,6 @@
 ## ⬡ MISSION LOG
 
 `2026` **FOUNDATION** — Portfolio, tooling, certifications, CTF competitions.<br>
-`2027` **DEPLOYMENT** — San Francisco, six-month cybersecurity internship.
 
 <div align="center">
 
