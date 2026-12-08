@@ -124,8 +124,6 @@ Currently seeking a six-month final-year internship in cybersecurity, security R
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:7C3AED&height=4"/>
-
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:3B82F6&height=4"/>
 
@@ -141,45 +139,6 @@ Currently seeking a six-month final-year internship in cybersecurity, security R
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:7C3AED&height=4"/>
 
-## ⬡ CYBER TRAINING GROUND
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
-<img src="https://img.shields.io/badge/Root--Me-1A1A2E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CTF-7C3AED?style=for-the-badge&logo=flag&logoColor=white"/>
-
-</div>
-
-### Independent Training
-
-- Hack The Box Academy
-- Certified Junior Cybersecurity Associate (CJCA) learning path
-- Root-Me challenges
-- Practical cybersecurity labs and CTF challenges
-
-### Selected CTF Challenges
-
-| Challenge | Domain |
-| :--- | :--- |
-| Chatty Cathy | OSINT |
-| Admitted Under Another Name | MSSQL |
-| Prying Eyes | MySQL |
-| Looking Back | Linux Privilege Escalation |
-| File Dump 01 | Steganography |
-| Locked... or Not? | Android Security |
-| Keypad Oracle | iOS Security |
-| Cereal Killer 02 | Reverse Engineering |
-
-### Academic Security Labs
-
-- **Penetration Testing:** reconnaissance, enumeration and vulnerability assessment.
-- **SOC & Incident Response:** Windows event log analysis, Sigma rules, threat detection and incident timeline reconstruction.
-- **Windows Security:** access tokens, SAM enumeration, security auditing, BitLocker and WDAC.
-- **Reverse Engineering:** static analysis of Windows binaries using IDA Pro.
-- **LLM Security:** prompt injection, security guardrails and automated security checks.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:3B82F6&height=4"/>
 
 ## ⬡ CURRENT OBJECTIVES
 
